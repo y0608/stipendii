@@ -1,0 +1,24 @@
+{
+  "slug": "bcause-uchenici",
+  "name": "„Готови за успех“ на BCause за ученици",
+  "provider": "Фондация BCause",
+  "providerUrl": "https://bcause.bg",
+  "summary": "800 € за учебната година за ученици в 11. и 12. клас с успех от 5.50, загубили родител или отраснали в институция.",
+  "levels": ["uchenik"],
+  "abroad": false,
+  "fields": [],
+  "amounts": [{ "value": 800, "currency": "EUR", "period": "year", "label": "по 80 € за 10 месеца" }],
+  "count": "Броят зависи от събраните дарения",
+  "duration": "10 месеца, от 1 октомври до 31 юли",
+  "criteria": [
+    "Ученици в държавно училище, които ще са в 11. или 12. клас.",
+    "Загубили един или двама родители или отраснали в специализирана институция.",
+    "Успех от предходната година поне „отличен“ 5.50."
+  ],
+  "opens": null,
+  "deadline": "2026-10-12",
+  "howToApply": ["Кандидатства се на две стъпки: онлайн формуляр, след това документите се изпращат по имейл."],
+  "documents": [],
+  "sourceUrl": "https://bcause.bg/en/news/news-grantmaking/1206-bcause-nabira-kandidati-za-stipendiantska-programa-gotovi-za-uspeh-2026-2027.html",
+  "lastChecked": "2026-12-22"
+}

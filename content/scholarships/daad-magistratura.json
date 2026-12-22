@@ -1,0 +1,32 @@
+{
+  "slug": "daad-magistratura",
+  "name": "Стипендии на DAAD за магистратура в Германия",
+  "provider": "Германска служба за академичен обмен (DAAD)",
+  "providerUrl": "https://www.daad.de",
+  "summary": "Месечна стипендия за магистратура в Германия, на немски или английски език.",
+  "levels": [
+    "magistar"
+  ],
+  "abroad": true,
+  "fields": [],
+  "amounts": [
+    {
+      "value": 992,
+      "currency": "EUR",
+      "period": "month"
+    }
+  ],
+  "criteria": [
+    "Програми на немски или английски език. Подробните условия са в базата данни на DAAD."
+  ],
+  "opens": null,
+  "deadline": null,
+  "deadlineNote": "Срокът е различен за всяка програма. Проверете го в базата данни на DAAD или при лектора на DAAD във вашия университет.",
+  "howToApply": [
+    "Кандидатства се през портала на DAAD. Лектори на DAAD има в СУ, ТУ София и ВТУ."
+  ],
+  "documents": [],
+  "sourceUrl": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+  "lastChecked": "2026-12-22",
+  "rolling": "Срокът зависи от програмата"
+}
