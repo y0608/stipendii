@@ -33,3 +33,10 @@ One JSON file per scholarship in `content/scholarships/`, named after its `slug`
 
 - Share images: Next writes them as extensionless `opengraph-image` files, which GitHub Pages would serve with the wrong type. `scripts/postbuild.mjs` renames them to `.png` and fixes the links.
 - The display font (Unbounded) has Bulgarian-locale letterforms. `globals.css` turns them off (`"locl" 0`) for legibility.
+
+## License
+
+You can use, change and share this, but not make money off of it.
+
+- Code: [PolyForm Noncommercial 1.0.0](LICENSE.md).
+- Scholarship entries in `content/scholarships/`: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text quoted from the official announcements belongs to its authors.
