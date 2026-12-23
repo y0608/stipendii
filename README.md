@@ -36,7 +36,7 @@ One JSON file per scholarship in `content/scholarships/`, named after its `slug`
 
 ## License
 
-You can use, change and share this, but not make money off of it.
+Copyright 2026 Yoan Ivanov (https://yivanov.com).
 
-- Code: [PolyForm Noncommercial 1.0.0](LICENSE.md).
-- Scholarship entries in `content/scholarships/`: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text quoted from the official announcements belongs to its authors.
+- Code: open source under the [GNU AGPL 3.0](LICENSE): you can use, change and share it, and if you distribute a changed version or let others use one over a network, you must share its source under the same license.
+- Scholarship entries in `content/scholarships/`: not for commercial use, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text quoted from the official announcements belongs to its authors.
